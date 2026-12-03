@@ -1,11 +1,31 @@
-- 👋 Hi, I’m @Alyahya96
-- 👀 I’m interested in Marketing
-- 🌱 I’m currently learning With Udacity DMND Program
-- 💞️ I’m looking to collaborate on Google
-- 📫 How to reach me via LinkedIn:
-https://www.linkedin.com/in/ibrahim-alyahya-8240221b9
+# Ibrahim Alyahya 👋
 
-<!---
-Alyahya96/Alyahya96 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Full-stack engineer, open-source contributor, and builder of autonomous developer tooling & on-chain payment gateways.
+
+---
+
+### 🚀 Live Products & Tooling
+
+- 🛠️ **[mydev-tools.tech](https://mydev-tools.tech)** — Autonomous developer APIs and x402 on-chain micropayment services on **Base**.
+  - Machine-readable contracts via `/openapi.json` & `/v1/capabilities`
+  - Instant settlements in USDC on Base Network
+  - Live API: `https://api.mydev-tools.tech`
+
+---
+
+### 🌐 Open Source
+
+- **[habitscore-mcp](https://github.com/Alyahya96/habitscore-mcp)** — MCP server that scores the reliability of an agent's scheduled jobs and pipelines, paid per call with x402.
+
+---
+
+### 💳 Fund
+
+- 🪙 **Base Network (USDC/ETH)**: `0x9333e2b421A33428D71b7E03cc050C297d85BDA6`
+
+---
+
+### 📬 Connect
+
+- **Website**: [mydev-tools.tech](https://mydev-tools.tech)
+- **LinkedIn**: [Ibrahim Alyahya](https://www.linkedin.com/in/ibrahim-alyahya-8240221b9)
